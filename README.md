@@ -1,4 +1,4 @@
-# Phoneme–Viseme Mismatch: Fine-Grained Cross-Modal Deepfake Detection
+# SyncCheck-An-Audio-Visual-Approach-to-Deepfake-Detection
 
 > A research-driven multimodal deepfake detection framework that explicitly models phoneme–viseme temporal alignment using cross-modal attention.
 
